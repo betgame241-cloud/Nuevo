@@ -1,0 +1,8 @@
+{
+  "name": "Social Profile Clone",
+  "description": "A fully editable Facebook-style profile clone with interactive posts, bio generation using Gemini, and responsive UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
