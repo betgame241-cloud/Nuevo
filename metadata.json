@@ -1,6 +1,6 @@
 {
-  "name": "Social Profile Clone",
-  "description": "A fully editable Facebook-style profile clone with interactive posts, bio generation using Gemini, and responsive UI.",
+  "name": "Doris Jocelyn Profile Clone",
+  "description": "A Facebook profile clone for Doris Jocelyn with Story and Post creation features.",
   "requestFramePermissions": [
     "camera",
     "microphone"
